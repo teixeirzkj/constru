@@ -1,0 +1,5 @@
+uploads/
+.thumbnail
+.vercel
+.DS_Store
+Thumbs.db
