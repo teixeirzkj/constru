@@ -1,0 +1,13 @@
+.git
+.gitignore
+.assetsignore
+.wrangler
+.vercel
+node_modules
+cloudflare
+wrangler.jsonc
+vercel.json
+uploads
+.thumbnail
+.DS_Store
+Thumbs.db
